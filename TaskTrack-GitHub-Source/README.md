@@ -51,3 +51,35 @@ The application listens on container port `5000`, mapped to host port `5000`. No
 
 ## Attribution
 This project was created as an original educational project for the OS Lab Docker & GitHub assignment. It is not based on an external open-source project.
+
+## Production Deployment
+
+TaskTrack was deployed successfully using Render with Docker.
+
+**Production URL:**  
+https://tasktrack-docker-github.onrender.com/
+
+**Health Check URL:**  
+https://tasktrack-docker-github.onrender.com/health
+
+**Deployment Configuration:**
+- Platform: Render
+- Deployment Type: Docker Web Service
+- Branch: main
+- Root Directory: TaskTrack-GitHub-Source
+- Dockerfile: Dockerfile
+- Port: 5000
+- Health Check Path: /health
+- Instance Plan: Free
+
+**Deployment Result:**  
+The Docker image was built successfully, and the application became accessible through its public URL. The health check endpoint returned:
+
+```json
+{
+  "service": "TaskTrack",
+  "status": "ok"
+}
+```
+
+**Note:** This deployment uses Render Web Service, not a traditional VPS.
